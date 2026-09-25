@@ -4,8 +4,8 @@
   "version": "0.1.0",
   "type": "module",
   "scripts": {
-    "dev": "vite --host 0.0.0.0",
-    "build": "tsc --noEmit && vite build",
+    "dev": "node init && vite --host 0.0.0.0",
+    "build": "node init && tsc --noEmit && vite build",
     "typecheck": "tsc --noEmit --pretty false",
     "preview": "vite preview --host 0.0.0.0",
     "test:e2e": "playwright test",
@@ -17,6 +17,7 @@
   },
   "dependencies": {
     "@capacitor/core": "8.5.2",
+    "node-fetch": "^3.3.2",
     "three": "^0.180.0"
   },
   "devDependencies": {
